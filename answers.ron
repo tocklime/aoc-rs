@@ -283,4 +283,7 @@
         11: (part1: Checked("571"), part2: Checked("511378159390560")),
         12: (part1: Checked("526"), part2: Unknown),
     },
+    2026: {
+        1: (part1: Checked("261880080"), part2: Checked("80366627")),
+    },
 }

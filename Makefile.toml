@@ -26,7 +26,7 @@ workspace = false
 description = "watch for latest changes to a single solution file and recompile and run on changes"
 install_crate = "cargo-watch"
 command = "cargo"
-args = ["watch", "--why", "-x", "run --release -p aoc_latest"]
+args = ["watch", "--ignore", "*.ron", "--why", "-x", "run --release -p aoc_latest"]
 workspace = false
 
 [tasks.watch2]
