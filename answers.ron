@@ -286,5 +286,6 @@
     2026: {
         1: (part1: Checked("261880080"), part2: Checked("80366627")),
         2: (part1: Checked("3505"), part2: Checked("5869")),
+        3: (part1: Checked("277"), part2: Checked("1103")),
     },
 }
