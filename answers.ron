@@ -287,6 +287,8 @@
         1: (part1: Checked("261880080"), part2: Checked("80366627")),
         2: (part1: Checked("3505"), part2: Checked("5869")),
         3: (part1: Checked("277"), part2: Checked("1103")),
+        4: (part1: Observed("7993"), part2: Observed("1709")),
+        5: (part1: Observed("25445"), part2: Observed("38265882")),
         6: (part1: Checked("1252"), part2: Checked("42,40")),
     },
 }

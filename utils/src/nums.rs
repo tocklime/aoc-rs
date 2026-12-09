@@ -37,14 +37,13 @@ where
     div_count
 }
 
-pub fn digits<T>(mut n: T) -> impl Iterator<Item = T>
+pub fn digits_in_base<T>(mut n: T, base: T) -> impl Iterator<Item = T>
 where
     T: Num + RemAssign<T> + DivAssign<T> + From<u8> + MulAssign<T> + PartialOrd + Copy,
 {
-    let ten: T = 10.into();
     let mut div = T::one();
-    while n >= div * ten {
-        div *= ten;
+    while n >= div * base {
+        div *= base;
     }
     std::iter::from_fn(move || {
         if div == T::zero() {
@@ -52,10 +51,16 @@ where
         } else {
             let v = n / div;
             n %= div;
-            div /= ten;
+            div /= base;
             Some(v)
         }
     })
+}
+pub fn digits<T>(n: T) -> impl Iterator<Item = T>
+where
+    T: Num + RemAssign<T> + DivAssign<T> + From<u8> + MulAssign<T> + PartialOrd + Copy,
+{
+    digits_in_base(n, 10.into())
 }
 
 pub fn exp_by_squares<N>(base: &N, mut exp: usize) -> N
