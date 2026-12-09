@@ -165,6 +165,9 @@ impl<T: Sized> Point<T> {
     pub const fn new(x: T, y: T) -> Self {
         Self { y, x }
     }
+    pub fn swap(self) -> Self {
+        Self { y: self.x, x: self.y }
+    }
     pub fn from_dim(p: (T, T)) -> Self {
         Self { x: p.1, y: p.0 }
     }
